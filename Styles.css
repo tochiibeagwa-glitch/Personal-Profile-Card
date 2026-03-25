@@ -1,0 +1,113 @@
+/* 1. Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f9;
+}
+
+/* 2. Centering the Card on the Page */
+.page-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* 3. Card Layout */
+.profile-card {
+    display: flex;
+    align-items: center;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    max-width: 550px;
+    width: 90%;
+    gap: 30px; /* Spacing between photo and text */
+}
+
+.profile-photo img{
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top top;
+}
+
+
+.profile-photo img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #f0f0f0;
+}
+
+/* 5. Typography */
+.profile-info {
+    flex: 1;
+}
+
+.name {
+    font-size: 1.8rem;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+.job-title {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #666;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.bio {
+    font-size: 0.95rem;
+    color: #777;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* 6. Social Links & Hover Effects */
+.social-links {
+    display: flex;
+    gap: 12px;
+}
+
+.icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.linkedin { background-color: #0077b5; }
+.twitter  { background-color: #1da1f2; }
+.github   { background-color: #333333; }
+
+.icon:hover {
+    transform: translateY(-5px);
+    filter: brightness(1.1);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive adjustment for smaller screens */
+@media (max-width: 480px) {
+    .profile-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    .social-links {
+        justify-content: center;
+    }
+}
