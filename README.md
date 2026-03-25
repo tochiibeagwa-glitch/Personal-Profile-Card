@@ -1,0 +1,2 @@
+# Profile Card
+This project demonstrates how to create a profile card photo using a placeholder image from https://placehold.co. The image is styled with CSS to appear as a rounded avatar, commonly used for user profiles in web applications.
